@@ -10,7 +10,7 @@
 
 == Inspector Values ==
 
-{| class="wikitable mw-collapsible" style="text-align:center;"
+{| class="wikitable" style="text-align:center;"
 |+ class="nowrap" | <h3>Version 2</h3>
 |-
 !colspan="2"|Rotation Parameters
