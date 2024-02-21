@@ -10,23 +10,36 @@
 
 == Inspector Values ==
 
-=== Current (Version 2) ===
-
-==== Rotation Parameters ====
-* Rotation Points: {0, 35, 70, 105, 140, 175}
-* Heating Speed: 40.0f
-* Cooling Speed: 40.0f
-
-==== Location Parameters ====
-* Move To Next Point: Off (Triggered by Fire Bullets)
-* Move to Prev Point: Off (Triggered by Ice Bullets)
-* Reset Pin Location: Off (Triggerable)
-* Final Pin Location: Off (Triggerable)
-
-==== Test-Only Rotation Paramters ====
-* Auto Cool Delay (On) : Off (Triggerable)
-* Auto Cool Trigger (On): Off (Triggerable)
-* Instant Rotation: Off (Triggerable) -->
+{| class="wikitable mw-collapsible" style="text-align:center;"
+|+ class="nowrap" | <h3>Version 2</h3>
+|-
+!colspan="2"|Rotation Parameters
+|-
+|Rotation Points||{0, 35, 70, 105, 140, 175}
+|-
+|Heating Speed||40
+|-
+|Cooling Speed||40
+|-
+!colspan="2"|Location Parameters
+|-
+|Move To Next Point||Off
+|-
+|Move To Prev Point||Off
+|-
+|Reset Pin Location||Off
+|-
+|Move Pin Location||Off
+|-
+!colspan="2"|Test-Only Rotation Parameters
+|-
+|Auto Cool Delay (On) ||Off
+|-
+|Auto Cool Trigger (On)||Off
+|-
+|Instant Rotation||Off
+|-
+|}
 
 == Features to Implement ==
 
