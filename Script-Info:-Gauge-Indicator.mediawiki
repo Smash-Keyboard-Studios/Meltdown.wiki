@@ -17,9 +17,9 @@
 |-
 |Rotation Points||{0, 35, 70, 105, 140, 175}
 |-
-|Heating Speed||40
+|Heating Speed [Positive]||40
 |-
-|Cooling Speed||40
+|Cooling Speed [Negative]||40
 |-
 !colspan="2"|Location Parameters
 |-
@@ -29,7 +29,7 @@
 |-
 |Reset Pin Location||Off
 |-
-|Move Pin Location||Off
+|Final Pin Location||Off
 |-
 !colspan="2"|Test-Only Rotation Parameters
 |-
