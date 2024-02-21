@@ -13,7 +13,7 @@
 === Current (Version 2) ===
 
 ==== Rotation Parameters ====
-* Rotation Points: {0, 35, 70, 105, 140, 175}
+<--* Rotation Points: {0, 35, 70, 105, 140, 175}
 * Heating Speed: 40.0f
 * Cooling Speed: 40.0f
 
@@ -26,7 +26,7 @@
 ==== Test-Only Rotation Paramters ====
 * Auto Cool Delay (On) : Off (Triggerable)
 * Auto Cool Trigger (On): Off (Triggerable)
-* Instant Rotation: Off (Triggerable)
+* Instant Rotation: Off (Triggerable) -->
 
 == Features to Implement ==
 
