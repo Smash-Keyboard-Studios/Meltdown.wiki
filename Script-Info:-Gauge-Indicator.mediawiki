@@ -31,5 +31,5 @@
 == Features to Implement ==
 
 === Version 3 === 
-* Allow Ice bullets to trigger Move to Prev Point.
+* Allow Ice bullets to trigger Move to Prev Point. (trivial)
 * Split Rotation Points into Heating and Cooling
