@@ -10,36 +10,28 @@
 
 == Inspector Values ==
 
-{| class="wikitable"
-|+ class="nowrap" | <h3>Version 2</h3>
-|-
-!colspan="2"|Rotation Parameters
-|-
-|Rotation Points||{0, 35, 70, 105, 140, 175}
-|-
-|Heating Speed [Positive]||40
-|-
-|Cooling Speed [Negative]||40
-|-
-!colspan="2"|Location Parameters
-|-
-|Move To Next Point||Off
-|-
-|Move To Prev Point||Off
-|-
-|Reset Pin Location||Off
-|-
-|Final Pin Location||Off
-|-
-!colspan="2"|Test-Only Rotation Parameters
-|-
-|Auto Cool Delay (On) ||Off
-|-
-|Auto Cool Trigger (On)||Off
-|-
-|Instant Rotation||Off
-|-
-|}
+<details>
+<summary>Version 2</summary>
+<table>
+
+<tr><th colspan="2">Rotation Parameters</th></tr>
+<tr><td>Rotation Points</td><td>{0, 35, 70, 105, 140, 175}</td></tr>
+<tr><td>Heating Speed [Positive]</td><td>40</td></tr>
+<tr><td>Cooling Speed [Negative]</td><td>40</td></tr>
+
+<tr><th colspan="2">Location Parameters</th></tr>
+<tr><td>Move To Next Point</td><td>Off</td></tr>
+<tr><td>Move To Prev Point</td><td>Off</td></tr>
+<tr><td>Reset Pin Location</td><td>Off</td></tr>
+<tr><td>Final Pin Location</td><td>Off</td></tr>
+
+<tr><th colspan="2">Test-Only Rotation Parameters</th></tr>
+<tr><td>Auto Cool Delay (On)</td><td>Off</td></tr>
+<tr><td>Auto Cool Trigger (On)</td><td>Off</td></tr>
+<tr><td>Instant Rotation</td><td>Off</td></tr></details>
+
+</table>
+
 
 == Features to Implement ==
 
