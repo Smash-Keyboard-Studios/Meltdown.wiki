@@ -28,7 +28,7 @@
 * Auto Cool Trigger (On): Off (Triggerable)
 * Instant Rotation: Off (Triggerable)
 
-==== Features to Implement ====
+=== Features to Implement ===
 
 * Allow Ice bullets to trigger Move to Prev Point.
 * Split Rotation Points into Heating and Cooling
