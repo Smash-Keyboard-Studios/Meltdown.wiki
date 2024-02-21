@@ -10,7 +10,7 @@
 
 == Inspector Values ==
 
-=== Current (V2) ===
+=== Current (Version 2) ===
 
 ==== Rotation Parameters ====
 * Rotation Points: {0, 35, 70, 105, 140, 175}
