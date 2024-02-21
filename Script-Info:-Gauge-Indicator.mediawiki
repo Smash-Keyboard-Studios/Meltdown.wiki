@@ -13,7 +13,7 @@
 === Current (Version 2) ===
 
 ==== Rotation Parameters ====
-<--* Rotation Points: {0, 35, 70, 105, 140, 175}
+<-- * Rotation Points: {0, 35, 70, 105, 140, 175}
 * Heating Speed: 40.0f
 * Cooling Speed: 40.0f
 
