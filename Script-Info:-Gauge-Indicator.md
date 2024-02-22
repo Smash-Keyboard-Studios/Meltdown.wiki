@@ -6,7 +6,7 @@
 
 #### Puzzle 3: The Boiler and Ice Wall
 
-* Used on the gauge pin on the boiler's gauge.
+* Attached to the gauge pin on the boiler's gauge.
 
 ## Inspector Values
 
