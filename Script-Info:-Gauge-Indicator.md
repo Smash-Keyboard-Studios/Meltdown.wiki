@@ -65,3 +65,6 @@
 ### Week 5 Version 
 * Allow Ice bullets to trigger Move to Prev Point [TRIVIAL]
 * Split Rotation Points into Heating and Cooling.
+
+## Suggestions for Jack
+* write here
