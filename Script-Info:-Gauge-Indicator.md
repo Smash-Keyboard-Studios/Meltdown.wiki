@@ -60,6 +60,8 @@
 
 </table></details>
 
+## [Link to Script File](https://github.com/solent-group/StudioModule2024/blob/Master/StudioUnityProject/Assets/Scripts/Puzzle%20Elements/Steam%20Generator/GaugeIndicator.cs)
+
 ## Features to Implement
 
 ### Week 5 Version
