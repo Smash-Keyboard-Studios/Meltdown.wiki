@@ -47,7 +47,7 @@
 </table></details>
 
 <details>
-<summary><b>Week 2 Version</b></summary>
+<summary><b>Week 2 Version (Creation)</b></summary>
 <br>
 <table>
 
@@ -62,6 +62,6 @@
 
 ## Features to Implement
 
-### Week 5 Version
+### Week 5 Version 
 * Allow Ice bullets to trigger Move to Prev Point [TRIVIAL]
 * Split Rotation Points into Heating and Cooling.
