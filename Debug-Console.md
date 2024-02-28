@@ -3,7 +3,7 @@ The debug console is a tool that allows us to test the game more efficiently. Th
 
 
 # How to use the console
-To open the console press the `[\`]` grave key on your keyboard.
+To open the console press the `[/`]` grave key on your keyboard.
 
 ![image](https://github.com/solent-group/StudioModule2024/assets/98326467/b569ff1a-d359-494e-975a-22593278b630)
 This menu will open. This menu is called the console.
