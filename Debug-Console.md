@@ -46,6 +46,8 @@ DebugConsole.Instance.TextToConsole(message)
 ## Creating a command
 Before you create a command, you will need to make sure there is a valid type and the console can parse it.
 
+You cannot overload commands, each command __**Must**__ have a unique command invoke.
+
 <details>
 <summary>Does your command take in more than 3 parameters, for example, `command x y z w`?</summary>
 <br>
@@ -68,4 +70,10 @@ to add another if statement, find where the command parse would fit best in the 
 it is best to copy and paste and then change the arguments, if you are typing this in manually, then make sure to return something. (0 - successful, 1 - unknown command, 2 - internal error)
 </details>
 
-Creating the command
+<details>
+<summary>Creating the command</summary>
+<br>
+At the top of the DebugConsole script, there is a List and then under the list static commands.
+Under the long list of commands, add your command. For example `public static Command<string> loadlevelname`.
+
+</details>
