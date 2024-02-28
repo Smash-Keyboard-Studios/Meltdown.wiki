@@ -30,8 +30,8 @@ Type help and then press enter.
 Here is how to use the code.
 
 ## Sending a message into the console
-<table>
+<details>
 test
-</table>
+</details>
 ## Creating a command
 
