@@ -31,7 +31,7 @@ Here is how to use the code.
 
 ## Sending a message into the console
 <details>
-<summery>cool beans</summery>
+<summary><b>Week 3 Version</b></summary>
 test
 </details>
 
