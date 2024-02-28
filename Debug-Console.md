@@ -93,4 +93,40 @@ SetSprintSpeed
 };
 ```
 
+Add your command above this.
+
+It is very important to know to NOT add variables to this script other than your command. No, you cannot add a player variable to the script. You are required to get the reference in the code and check if null. If you don't follow this, then your command will cause the game to crash.
+
+Going to use the example.
+```csharp
+//The first parameter is the command to type in the console, the second is the description and the third is for the help message.
+LoadLevelName = new Command<string>("loadlevelname", "load the level with the build index name", "loadlevelname <string>", (buildName) => 
+{
+SceneManager.LoadScene(buildName);
+});
+```
+
+Once you have created and programmed your command catch any potential errors (ideally in a try catch method).
+
+You will need to add your command to the list from earlier.
+
+You just add a comma at the last item and add your command to the list.
+
+```csharp
+commands = new List<object>
+{
+Test,
+TestMessage,
+Help,
+LoadLevel,
+ToggleMouse,
+TP,
+DestroyObjectCommand,
+SetSprintSpeed,
+LoadLevelName // <-- I added this
+};
+```
+
+Once you are done, you can now save and test your command.
+
 </details>
