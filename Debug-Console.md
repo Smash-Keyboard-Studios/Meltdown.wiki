@@ -17,7 +17,15 @@ Type help and then press enter.
 
 |Comand|Syntax|What it does|
 |-|-|-|
-|test|`test`|test|
+|test|`test`|sends a debug message into the console|
+|send|`send <string[] message>`|sends the message you typed into the console|
+|help|`help`|generates the help message|
+|loadlevel|`loadlevel <int>`|loads that level with the given build index number|
+|togglemouse|`togglemouse`|closes the debug console and makes the mouse visible, useful on the main menu|
+|tp|`tp <float x> <float y> <float z>`|will teleport the player in the direction given|
+|obliterate|`obliterate`|deletes the game object you are currently looking at 50m in front|
+|sprintspeed|`sprintspeed <float>`|will change the player's sprint speed to that value, default is 7|
+
 
 
 how to create a command (maybe)
