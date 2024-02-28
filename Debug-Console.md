@@ -48,7 +48,7 @@ Before you create a command, you will need to make sure there is a valid type an
 
 <details>
 <summary>Does your command take in more than 3 parameters, for example, `command x y z w`?</summary>
-
+<br>
 with the current state of the console, you will need to create the data type. Don't fear, it is not hard to add another data type.
 
 Look for the script called `CommandBaseTypes` and open it.
@@ -58,7 +58,7 @@ go to the bottom copy the last function and paste it at the bottom. Then add ano
 
 <details>
 <summary>Can your command be parsed?</summary>
-
+<br>
 Open the DebugConsole script and go to the function called ParseCommand(string input).
 
 Look through the if statements and check if your command can be parsed, if not, you will need to add another if statement.
