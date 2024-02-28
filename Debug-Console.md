@@ -29,12 +29,16 @@ Type help and then press enter.
 # Code stuff
 Here is how to use the code.
 
-## Sending a message into the console
+## Sending a message to the console
+
+by using the `TextToConsole(string)` function, you can display a message to the console.
+
 <details>
 <summary>How to code</summary>
 
 ```csharp
-test
+string message = "exaple"
+DebugConsole.Instance.TextToConsole(message)
 ```
 
 </details>
