@@ -26,13 +26,11 @@ Type help and then press enter.
 |obliterate|`obliterate`|deletes the game object you are currently looking at 50m in front|
 |sprintspeed|`sprintspeed <float>`|will change the player's sprint speed to that value, default is 7|
 
-# <Code stuff>
+# Code stuff
 Here is how to use the code.
 
 ## Sending a message into the console
-
+<test>
 test
-
+</test>
 ## Creating a command
-
-</Code stuff>
