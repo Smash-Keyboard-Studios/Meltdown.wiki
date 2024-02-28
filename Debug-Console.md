@@ -30,7 +30,9 @@ Type help and then press enter.
 Here is how to use the code.
 
 ## Sending a message into the console
-<details><summery>cool beans</summery>
+<details>
+<summery>cool beans</summery>
 test
 </details>
+
 ## Creating a command
