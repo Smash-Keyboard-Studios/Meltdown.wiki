@@ -14,8 +14,9 @@ Type help and then press enter.
 # All commands
 
 ![image](https://github.com/solent-group/StudioModule2024/assets/98326467/db73e2ec-c3a2-4e70-8576-e284bd7e166f)
-|-|-|
-|Test|command|
+|test|test|
+|----|----|
+|test|test|
 
 
 how to create a command (maybe)
