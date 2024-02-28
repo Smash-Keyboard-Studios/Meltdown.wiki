@@ -33,7 +33,7 @@ Here is how to use the code.
 <details>
 <summary>How to code</summary>
 
-```
+```csharp
 test
 ```
 
