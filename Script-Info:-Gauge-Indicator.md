@@ -10,7 +10,34 @@
 
 ## Inspector Values
 
-<h3>Week 4 Version</h3>
+<h3>Week 5 Version</h3>
+<table>
+
+<tr><th colspan="2">Rotation Parameters</th></tr>
+<tr><td>Heat Rotation Points</td><td>{0.0f, 70f, 140.0f, 210.0f}</td></tr>
+<tr><td>Cool Rotation Points</td><td>{0.0f, 35.0f, 70.0f, 105.0f, 140.0f, 175.0f, 210.0f}</td></tr>
+<tr><td>Heating Speed [Positive]</td><td>40</td></tr>
+<tr><td>Cooling Speed [Negative]</td><td>40</td></tr>
+
+<tr><th colspan="2">Location Parameters</th></tr>
+<tr><td>Destination Degrees</td><td>Off</td></tr>
+<tr><td>Move To Next Point</td><td>Off</td></tr>
+<tr><td>Move To Prev Point</td><td>Off</td></tr>
+<tr><td>Reset Pin Location</td><td>Off</td></tr>
+<tr><td>Final Pin Location</td><td>Off</td></tr>
+
+<tr><th colspan="2">Test-Only Rotation Parameters</th></tr>
+<tr><td>Auto Cool Delay (On)</td><td>Off</td></tr>
+<tr><td>Auto Cool Trigger (On)</td><td>Off</td></tr>
+<tr><td>Instant Rotation</td><td>Off</td></tr>
+<tr><td>Runtime Position</td><td>Off</td></tr>
+<tr><td>Heat Only Scale</td><td>Off</td></tr>
+</details>
+
+</table>
+
+<details>
+<summary><b>Week 4 Version</b></summary>
 <table>
 
 <tr><th colspan="2">Rotation Parameters</th></tr>
@@ -30,6 +57,7 @@
 <tr><td>Instant Rotation</td><td>Off</td></tr></details>
 
 </table>
+</details>
 
 <details>
 <summary><b>Week 3 Version</b></summary>
