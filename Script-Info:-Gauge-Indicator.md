@@ -20,7 +20,7 @@
 <tr><td>Cooling Speed [Negative]</td><td>40</td></tr>
 
 <tr><th colspan="2">Location Parameters</th></tr>
-<tr><td>Destination Degrees</td><td>175.0f </td></tr>
+<tr><td>Destination Degrees</td><td>175</td></tr>
 <tr><td>Move To Next Point</td><td>Off</td></tr>
 <tr><td>Move To Prev Point</td><td>Off</td></tr>
 <tr><td>Reset Pin Location</td><td>Off</td></tr>
