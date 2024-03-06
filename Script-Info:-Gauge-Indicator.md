@@ -133,10 +133,10 @@
 
 ## Features to Implement
 
-### Week 5 Version
-* Allow Ice bullets to trigger Move to Prev Point [TRIVIAL]
-* Split Rotation Points into Heating and Cooling.
-* Add robustness to changing arrays during runtime.
+### Week 7 Version
+* Separate Equal End Point into Heat and Ice.
+* Add Trigger Heat/Cool calls x number of times.
+* Allow for other destinations and tolerances.
 
 ## Suggestions
 * write here
