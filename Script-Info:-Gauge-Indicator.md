@@ -134,9 +134,9 @@
 ## Features to Implement
 
 ### Week 7 Version
-* Separate Equal End Point into Heat and Ice.
+* Separate Equal End Point into Heat and Ice. [DONE]
+* Allow for other destinations and tolerances. [DONE]
 * Add Trigger Heat/Cool calls x number of times.
-* Allow for other destinations and tolerances.
 
 ## Suggestions
 * write here
