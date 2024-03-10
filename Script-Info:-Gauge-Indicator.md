@@ -172,6 +172,20 @@
 
 </table></details>
 
+## Descriptions
+
+### Rotation Features
+
+**Rotation Axis** – Allows setting of the axis to rotate around. The arguments should be 1, 0, or -1 for X, Y, & Z. The default rotation for the gauge pin/hand X, Y & Z degrees should be in whole numbers ideally.
+
+**Heat/Cool Rotation Points** – Allows for the custom setting of points to rotate to along the way (in degrees). The first heat rotation point will be the start point and the final heat point marks the last point the device can be heated to. The first cool rotation point is the furthest point the device can be cooled to, which can be the same as the start point. Note that these settings are overridden by the Equal Heat/Cool Points feature. These points can also be negative, but will not work as expected in some cases.
+
+**Equal Heat/Cool Points (0-50)** – For this feature, you specify a number of equal proportions in which the heat or cool scale can be divided into. If this value is 0, the custom points above are used, otherwise this feature overrides them with points equally spaced apart based on single values for each scale. For each scale, there is also an end point (1–360 in degrees) which determines the size of the scale.
+
+**Heating/Cooling Speed (0-100)** – Allows you to specify an arbitrary number which can be adjusted during testing, which equates to the speed of the heating or cooling rotation.
+
+
+
 ## [Link to Script File](https://github.com/solent-group/StudioModule2024/blob/Master/StudioUnityProject/Assets/Scripts/Puzzle%20Elements/Steam%20Generator/GaugeIndicator.cs)
 
 ## Features to Implement
@@ -180,3 +194,5 @@ Currently none.
 
 ## Suggestions
 * write here
+
+And Feel Free to change anything from variables to private to public and vice versa (bearing in mind some combinations aren't logically valid for structs).
