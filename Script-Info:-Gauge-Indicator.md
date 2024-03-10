@@ -225,4 +225,4 @@ Currently none.
 ## Suggestions
 * write here
 
-And Feel Free to change anything from variables to private to public and vice versa (bearing in mind some combinations aren't logically valid for structs).
+Feel free to change any variables from private to public and vice versa (bearing in mind some combinations aren't logically valid for structs).
