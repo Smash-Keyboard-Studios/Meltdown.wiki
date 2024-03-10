@@ -1,5 +1,9 @@
 # Gauge Indicator Script
 
+![Gauge Hand Rotation](https://github.com/solent-group/StudioModule2024/assets/943031/0a923fad-522b-4ef4-bf33-ff26caed0dd8)
+
+This script allows for rotation rotation of a gauge hand forwards and backwards at different increments based on two different scales – one for heating and the other for cooling (the reverse).
+
 ## Locations Used
 
 ### Level 3
