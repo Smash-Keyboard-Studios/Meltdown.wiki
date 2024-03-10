@@ -176,13 +176,13 @@
 
 ### (General) Rotation Features
 
-**Rotation Axis** – Allows setting of the axis to rotate around. The arguments should be 1, 0, or -1 for X, Y, & Z. The default rotation for the gauge pin/hand X, Y & Z degrees should be in whole numbers ideally.
+**Rotation Axis** – Allows the setting of the axis to rotate around. The arguments should be 1, 0, or -1 for X, Y, & Z. The default rotation for the gauge pin/hand’s X, Y & Z degrees should be in whole numbers.
 
-**Heat/Cool Rotation Points** – Allows for the custom setting of points to rotate to along the way (in degrees). The first heat rotation point will be the start point and the final heat point marks the last point the device can be heated to. The first cool rotation point is the furthest point the device can be cooled to, which can be the same as the start point. Note that these settings are overridden by the Equal Heat/Cool Points feature. These points can also be negative, but will not work as expected in some cases.
+**Heat/Cool Rotation Points** – Allows for the custom setting of points to rotate to along the way (in degrees). The first heat rotation point corresponds to the start point and the final heat point marks the last point the device can be heated to. The first cool rotation point is the furthest point the device can be cooled to, which can be the same as the start point. Note that these settings are overridden by the Equal Heat/Cool Points feature. These points can also be negative, but will not work as expected in some cases.
 
-**Equal Heat/Cool Points (0-50)** – For this feature, you specify a number of equal proportions in which the heat or cool scale can be divided into. If this value is 0, the custom points above are used, otherwise this feature overrides them with points equally spaced apart based on single values for each scale. For each scale, there is also an end point (1–360 in degrees) which determines the size of the scale.
+**Equal Heat/Cool Points (0-50)** – For this feature, you specify a number of equal proportions in which the heat or cool scale can be divided into. If this value is 0, the custom points above are used, otherwise this feature overrides them with points equally spaced apart based on a value for each scale. For each scale, there is also an end point (1–360 in degrees) which determines the size of the scale.
 
-**Heating/Cooling Speed (0-100)** – Allows you to specify an arbitrary number which can be adjusted during testing, which equates to the speed of the heating or cooling rotation.
+**Heating/Cooling Speed (0-100)** – Allows you to specify arbitrary values for speeds which can be determined during testing and which equate to the speed of either the heating or cooling rotation.
 
 ### Location Features
 
@@ -200,7 +200,7 @@
 
 **Auto Cool Delay** – Sets the delay in seconds for autocooling to trigger.
 
-**Auto Cool On** – Sets whether the autocooling is currently happening or not.
+**Auto Cool On (0-100)** – Sets whether the autocooling is currently happening or not.
 
 **Auto CoolTrigger On** – Sets whether autocooling is triggered or not.
 
