@@ -10,11 +10,11 @@ This script allows for rotation rotation of a gauge hand forwards and backwards 
 
 #### Puzzle 3: The Boiler and Ice Wall
 
-* Attached to the gauge pin on the boiler's gauge.
+- Attached to the gauge pin on the boiler's gauge.
 
 ## Inspector Values
 
-<h3>Week 7 Version</h3>
+### Week 7 Version
 <table>
 
 <tr><th colspan="2">Rotation Parameters</th></tr>
@@ -180,53 +180,52 @@ This script allows for rotation rotation of a gauge hand forwards and backwards 
 
 ### (General) Rotation Features
 
-**Rotation Axis** – Allows the setting of the axis to rotate around. The arguments should be 1, 0, or -1 for X, Y, & Z. The default rotation for the gauge pin/hand’s X, Y & Z degrees should be in whole numbers.
+- **Rotation Axis** – Allows the setting of the axis to rotate around. The arguments should be 1, 0, or -1 for X, Y, & Z. The default rotation for the gauge pin/hand’s X, Y & Z degrees should be in whole numbers.
 
-**Heat/Cool Rotation Points** – Allows for the custom setting of points to rotate to along the way (in degrees). The first heat rotation point corresponds to the start point and the final heat point marks the last point the device can be heated to. The first cool rotation point is the furthest point the device can be cooled to, which can be the same as the start point. Note that these settings are overridden by the Equal Heat/Cool Points feature. These points can also be negative, but will not work as expected in some cases.
+- **Heat/Cool Rotation Points** – Allows for the custom setting of points to rotate to along the way (in degrees). The first heat rotation point corresponds to the start point and the final heat point marks the last point the device can be heated to. The first cool rotation point is the furthest point the device can be cooled to, which can be the same as the start point. Note that these settings are overridden by the Equal Heat/Cool Points feature. These points can also be negative, but will not work as expected in some cases.
 
-**Equal Heat/Cool Points (0-50)** – For this feature, you specify a number of equal proportions in which the heat or cool scale can be divided into. If this value is 0, the custom points above are used, otherwise this feature overrides them with points equally spaced apart based on a value for each scale. For each scale, there is also an end point (1–360 in degrees) which determines the size of the scale.
+- **Equal Heat/Cool Points (0-50)** – For this feature, you specify a number of equal proportions in which the heat or cool scale can be divided into. If this value is 0, the custom points above are used, otherwise this feature overrides them with points equally spaced apart based on a value for each scale. For each scale, there is also an end point (1–360 in degrees) which determines the size of the scale.
 
-**Heating/Cooling Speed (0-100)** – Allows you to specify arbitrary values for speeds which can be determined during testing and which equate to the speed of either the heating or cooling rotation.
+- **Heating/Cooling Speed (0-100)** – Allows you to specify arbitrary values for speeds which can be determined during testing and which equate to the speed of either the heating or cooling rotation.
 
 ### Location Features
 
-**Destinations** – Allows you to set points on the scales which can trigger events if the point is landed on. There is also a tolerance value which you can set, allowing for a range of values either side to trigger a corresponding event. For instance, if the tolerance was 10, 10 degrees either side of the degrees of the actual position (relative to the starting point) would trigger the event in question.
+- **Destinations** – Allows you to set points on the scales which can trigger events if the point is landed on. There is also a tolerance value which you can set, allowing for a range of values either side to trigger a corresponding event. For instance, if the tolerance was 10, 10 degrees either side of the degrees of the actual position (relative to the starting point) would trigger the event in question.
 
-**Move To Next Point** – This corresponds to a single heating rotation (normally in the positive direction).
+- **Move To Next Point** – This corresponds to a single heating rotation (normally in the positive direction).
 
-**Move to Prev Point** – This corresponds to a single cooling rotation (normally in the negative direction).
+- **Move to Prev Point** – This corresponds to a single cooling rotation (normally in the negative direction).
 
-**Reset Pin Location** – This resets the location of the gauge hand/pin to the starting position.
+- **Reset Pin Location** – This resets the location of the gauge hand/pin to the starting position.
 
-**Final Pin Location** – This moves the location of the gauge hand/pin to the final (heat rotation) position.
+- **Final Pin Location** – This moves the location of the gauge hand/pin to the final (heat rotation) position.
 
 ### Test Features
 
-**Auto Cool Delay (0-100)** – Sets the delay in seconds for autocooling to trigger.
+- **Auto Cool Delay (0-100)** – Sets the delay in seconds for autocooling to trigger.
 
-**Auto Cool On** – Sets whether the autocooling is currently happening or not.
+- **Auto Cool On** – Sets whether the autocooling is currently happening or not.
 
-**Auto CoolTrigger On** – Sets whether autocooling is triggered or not.
+- **Auto CoolTrigger On** – Sets whether autocooling is triggered or not.
 
-**Instant Rotation** – Allows for rotations to happen at the fastest possible speed, akin to teleporting.
+- **Instant Rotation** – Allows for rotations to happen at the fastest possible speed, akin to teleporting.
 
-**Run Time Reposition** – Allows for the custom rotation points to be adjusted, and for them to adapt to the new points after the next rotation. Currently not functional for cooling points.
+- **Run Time Reposition** – Allows for the custom rotation points to be adjusted, and for them to adapt to the new points after the next rotation. Currently not functional for cooling points.
 
-**Heat Only Scale** – if turned on, ignores the cool rotation points and uses the heat rotation points for when cooling happens.
+- **Heat Only Scale** – if turned on, ignores the cool rotation points and uses the heat rotation points for when cooling happens.
 
-**Fire/Ice Calls (0-50)** – Determines the number of times a heat or cool rotation happens in succession.
+- **Fire/Ice Calls (0-50)** – Determines the number of times a heat or cool rotation happens in succession.
 
-**Starting Position/Rotation** – Allows the overriding of the starting position and starting rotation with Euler angles, respectively, if turned on.
+- **Starting Position/Rotation** – Allows the overriding of the starting position and starting rotation with Euler angles, respectively, if turned on.
 
-**Min Location** – This moves to the location of the first cool rotation point (in other words, the minimum location of the scale).
+- **Min Location** – This moves to the location of the first cool rotation point (in other words, the minimum location of the scale).
 
 ## [Link to Script File](https://github.com/solent-group/StudioModule2024/blob/Master/StudioUnityProject/Assets/Scripts/Puzzle%20Elements/Steam%20Generator/GaugeIndicator.cs)
 
 ## Features to Implement
-
-Currently none. 
+- Currently none. 
 
 ## Suggestions
-* write here
+- write here
 
 Feel free to change any variables from private to public and vice versa (bearing in mind some combinations aren't logically valid for structs).
