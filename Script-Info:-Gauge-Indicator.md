@@ -199,14 +199,22 @@
 ### Test Features
 
 **Auto Cool Delay** – Sets the delay in seconds for autocooling to trigger.
+
 **Auto Cool On** – Sets whether the autocooling is currently happening or not.
+
 **Auto CoolTrigger On** – Sets whether autocooling is triggered or not.
+
 **Instant Rotation** – Allows for rotations to happen at the fastest possible speed, akin to teleporting.
+
 **Run Time Reposition** – Allows for the custom rotation points to be adjusted, and for them to adapt to the new points after the next rotation. Currently not functional for cooling points.
+
 **Heat Only Scale** – if turned on, ignores the cool rotation points and uses the heat rotation points for when cooling happens.
-**Fire/Ice Calls (0-50) ** – Determines the number of times a heat or cool rotation happens in succession.
-**Starting Position/Rotation ** – Allows the overriding of the starting position and starting rotation with Euler angles, respectively, if turned on.
-**Min Location ** – This moves to the location of the first cool rotation point (in other words, the minimum location of the scale).
+
+**Fire/Ice Calls (0-50)** – Determines the number of times a heat or cool rotation happens in succession.
+
+**Starting Position/Rotation** – Allows the overriding of the starting position and starting rotation with Euler angles, respectively, if turned on.
+
+**Min Location** – This moves to the location of the first cool rotation point (in other words, the minimum location of the scale).
 
 ## [Link to Script File](https://github.com/solent-group/StudioModule2024/blob/Master/StudioUnityProject/Assets/Scripts/Puzzle%20Elements/Steam%20Generator/GaugeIndicator.cs)
 
