@@ -198,9 +198,9 @@
 
 ### Test Features
 
-**Auto Cool Delay** – Sets the delay in seconds for autocooling to trigger.
+**Auto Cool Delay (0-100)** – Sets the delay in seconds for autocooling to trigger.
 
-**Auto Cool On (0-100)** – Sets whether the autocooling is currently happening or not.
+**Auto Cool On** – Sets whether the autocooling is currently happening or not.
 
 **Auto CoolTrigger On** – Sets whether autocooling is triggered or not.
 
