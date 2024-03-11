@@ -4,7 +4,7 @@ This script plays explosion sounds at the start of the level, with accompanying 
 
 ## Locations Used
 
-TestingBoomEntrance Scene
+### TestingBoomEntrance Scene
 
 ## Inspector Values
 
