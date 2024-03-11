@@ -14,7 +14,7 @@ This script allows for rotation rotation of a gauge hand forwards and backwards 
 
 ## Inspector Values
 
-### Week 7 Version
+### Week 7 Version (Current)
 <table>
 
 <tr><th colspan="2">Rotation Parameters</th></tr>
