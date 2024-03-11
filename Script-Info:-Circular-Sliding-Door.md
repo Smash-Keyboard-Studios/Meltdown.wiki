@@ -19,7 +19,7 @@
 - Open Distance (0-10) – Sets the distance to open.
 - Door Speed (0-10) – Sets the speed the door opens at.
 
-## [Link to Script File](https://github.com/solent-group/StudioModule2024/blob/Master/StudioUnityProject/Assets/Scripts/Managers/BoomEntrance/BoomEntrance.cs)
+## [Link to Script File](https://github.com/solent-group/StudioModule2024/blob/Master/StudioUnityProject/Assets/Scripts/Puzzle%20Elements/Sliding%20Circular%20Door/SlidingCircularDoor.cs)
 
 ## Features to Implement
 - Door Closed Boolean
