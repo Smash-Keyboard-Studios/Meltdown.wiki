@@ -34,9 +34,9 @@ This script plays explosion sounds at the start of the level, with accompanying 
 ## [Link to Script File](https://github.com/solent-group/StudioModule2024/blob/Master/StudioUnityProject/Assets/Scripts/Managers/BoomEntrance/BoomEntrance.cs)
 
 ## Features to Implement
-- Currently none. 
+- Shake and Play Audio Clip Booleans. 
 
 ## Suggestions
-- Shake Audio Clips
+- write here.
 
 Feel free to change any variables from private to public and vice versa (bearing in mind some combinations aren't logically valid for structs).
