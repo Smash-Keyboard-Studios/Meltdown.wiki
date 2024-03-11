@@ -37,6 +37,6 @@ This script plays explosion sounds at the start of the level, with accompanying 
 - Currently none. 
 
 ## Suggestions
-- write here
+- Shake Audio Clips
 
 Feel free to change any variables from private to public and vice versa (bearing in mind some combinations aren't logically valid for structs).
