@@ -10,9 +10,9 @@ This script plays explosion sounds at the start of the level, with accompanying 
 
 <table>
 <tr><th colspan="2">Shake Parameters</th></tr>
-<tr><td>Shake Seconds</td><td>{x: 0, y: 0, z: -1} (back)</td></tr>
-<tr><td>Shake Horizontal</td><td>{0, 70, 140, 210}</td></tr>
-<tr><td>Shake Vertical</td><td>{0, 35, 70, 105, 140, 175, 210}</td></tr>
+<tr><td>Shake Seconds</td><td>180%</td></tr>
+<tr><td>Shake Horizontal</td><td>80%</td></tr>
+<tr><td>Shake Vertical</td><td>150%</td></tr>
 <tr><th colspan="2">Audio Parameters</th></tr>
 <tr><td>Tracks</td><td>2</td></tr>
 <tr><td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[0]</td><td>{name = Track 1, audioClip = null, pitch = 300f, volume = 70f}</td></tr>
