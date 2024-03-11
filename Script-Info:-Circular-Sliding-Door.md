@@ -1,0 +1,30 @@
+# Circular Sliding Door Script
+
+## Locations Used
+
+### TestingBoomEntrance Scene
+
+## Inspector Values
+
+<table>
+<tr><th colspan="2">Door Parameters</th></tr>
+<tr><td>Open Distance</td><td>0.6</td></tr>
+<tr><td>Door Speed</td><td>0.7</td></tr>
+</table>
+
+## Descriptions
+
+### Door Parameters
+
+Open Distance (0-10) – Sets the distance to open.
+Door Speed (0-10) – Sets the speed the door opens at.
+
+## [Link to Script File](https://github.com/solent-group/StudioModule2024/blob/Master/StudioUnityProject/Assets/Scripts/Managers/BoomEntrance/BoomEntrance.cs)
+
+## Features to Implement
+- Door Closed Boolean
+
+## Suggestions
+- write here.
+
+Feel free to change any variables from private to public and vice versa (bearing in mind some combinations aren't logically valid for structs).
