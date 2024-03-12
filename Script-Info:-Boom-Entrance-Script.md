@@ -19,6 +19,9 @@ This script plays explosion sounds at the start of the level, with accompanying 
 <tr><td>Tracks</td><td>2</td></tr>
 <tr><td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[0]</td><td>{name = Track 1, audioClip = null, pitch = 300f, volume = 70f}</td></tr>
 <tr><td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[1]</td><td>{name = Track 2, audioClip = null, pitch = 150f, volume = 50f}</td></tr>
+<tr><th colspan="2">Action Parameters</th></tr>
+<tr><td>Shake</td><td>Off</td></tr>
+<tr><td>Play Audio Clips</td><td>Off</td></tr>
 </table>
 
 ## Descriptions
