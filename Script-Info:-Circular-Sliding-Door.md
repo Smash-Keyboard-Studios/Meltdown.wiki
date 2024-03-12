@@ -10,6 +10,7 @@
 <tr><th colspan="2">Door Parameters</th></tr>
 <tr><td>Open Distance</td><td>0.6</td></tr>
 <tr><td>Door Speed</td><td>0.7</td></tr>
+<tr><td>Open Door</td><td>Off</td></tr>
 </table>
 
 ## Descriptions
