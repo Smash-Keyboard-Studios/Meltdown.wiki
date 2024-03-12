@@ -1,5 +1,9 @@
 # Circular Sliding Door Script
 
+![Circular Sliding Doors](https://github.com/solent-group/StudioModule2024/assets/943031/a376fb87-b183-4961-9cdd-c805d38de58d)
+
+This script moves each half of a door to open and close a gap.
+
 ## Locations Used
 
 ### TestingBoomEntrance Scene
