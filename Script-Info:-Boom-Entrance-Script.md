@@ -1,5 +1,7 @@
 # Boom Entrance Script
 
+https://github.com/solent-group/StudioModule2024/assets/943031/bfec9616-390a-415b-86a1-175769fe5bbd
+
 This script plays explosion sounds at the start of the level, with accompanying shaking.
 
 ## Locations Used
