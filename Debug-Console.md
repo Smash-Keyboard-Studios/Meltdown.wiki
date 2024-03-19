@@ -25,6 +25,7 @@ Type help and then press enter.
 |tp|`tp <float x> <float y> <float z>`|will teleport the player in the direction given|
 |obliterate|`obliterate`|deletes the game object you are currently looking at 50m in front|
 |sprintspeed|`sprintspeed <float>`|will change the player's sprint speed to that value, default is 7|
+|infammo|`infammo`|grants infinite ammo for the player|
 
 # Code stuff
 Here is how to use the code.
