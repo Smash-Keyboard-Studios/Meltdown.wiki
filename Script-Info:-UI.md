@@ -51,3 +51,9 @@ If the player clicks the close button the play menu will close and the player wi
 Next is the Options Menu. This menu allows the player to change their settings at will. These settings include volume, mouse sensitivity, and toggle crouch.
 
 <img width="402" alt="image" src="https://github.com/Smash-Keyboard-Studios/Meltdown/assets/145476104/9cf33849-f7b3-453b-8fbd-24f12adebd69">
+
+Both the volume and mouse sensitivity are controlled by sliders. As the name suggest they control both the volume of the game and the sensitivity of the mouse. Both settings have a min and Max value to them.
+
+<img width="281" alt="image" src="https://github.com/Smash-Keyboard-Studios/Meltdown/assets/145476104/f73f594f-2a82-4c5f-b572-f8c681d104cc">
+<img width="278" alt="image" src="https://github.com/Smash-Keyboard-Studios/Meltdown/assets/145476104/069be44e-6bb4-413e-bfcb-cfda06b253e2">
+
