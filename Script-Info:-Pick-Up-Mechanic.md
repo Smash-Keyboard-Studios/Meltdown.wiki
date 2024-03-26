@@ -8,8 +8,6 @@ The Hold Area is a empty game object which is also attached to the PlayerHolder 
 
 This is what the pick up object will be attached/linked to when the player picks up the object of choice. This could be anything to a puzzle cube, to a chair as long as the object is within the player weight limit.
 
-<img width="219" alt="image" src="https://github.com/Smash-Keyboard-Studios/Meltdown/assets/145476104/72a2b87b-3046-4de9-9581-1f8b94fc7d49">
-
 The pickup Range is simply as it states, it is the range the Hold Area game object has to be from the object to pick up the object. 
 
 Pickup force is how fast the object will move towards the hold area game object when and/if the player uses the interaction button (E Key) on the object.
@@ -29,6 +27,7 @@ The mainGun game object is a game object which is attached to the script. This o
 The player game object also needs to be linked to the script as it allows another script to be linked with the Pick Up Controller script. All the link does it allows if the player can still fire the gun when they pick up or drop a object.
 
 This is the script
+
 
 
 This video demonstrates how someone can use the script.
