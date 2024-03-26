@@ -1,0 +1,1 @@
+This page of the wiki explains the script pick up controller. This script is attached to the player prefab. This script allows the player to pick up any object within a certain weight limit. 
