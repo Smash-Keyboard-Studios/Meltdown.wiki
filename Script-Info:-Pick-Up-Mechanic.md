@@ -28,6 +28,9 @@ The mainGun game object is a game object which is attached to the script. This o
 
 The player game object also needs to be linked to the script as it allows another script to be linked with the Pick Up Controller script. All the link does it allows if the player can still fire the gun when they pick up or drop a object.
 
+This is the script
+
+
 This video demonstrates how someone can use the script.
 
 
