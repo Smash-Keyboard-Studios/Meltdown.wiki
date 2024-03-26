@@ -28,9 +28,6 @@ The player game object also needs to be linked to the script as it allows anothe
 
 This is the script
 
-
+[Script File](https://github.com/Smash-Keyboard-Studios/Meltdown/blob/Staging/MeltdownUnity/Assets/Scripts/Player/Item%20Grab/PickupController.cs)
 
 This video demonstrates how someone can use the script.
-
-
-
