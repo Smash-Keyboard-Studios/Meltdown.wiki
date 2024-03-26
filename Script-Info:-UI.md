@@ -10,4 +10,34 @@ First I will explain the main menu.
 
 <img width="419" alt="image" src="https://github.com/Smash-Keyboard-Studios/Meltdown/assets/145476104/99b941f4-3e06-4362-9c4f-111043b1b6ae">
 
-The main menu has 4 buttons, the play 
+The main menu has 4 buttons, Play, Options, Credits, Exit To Desktop. If the player clicks the play button the main menu will disappear while the play menu will become visible.
+
+<img width="281" alt="image" src="https://github.com/Smash-Keyboard-Studios/Meltdown/assets/145476104/c4b2026f-8599-49c6-ba40-65f242611d3c">
+
+If the player clicks the Options menu just like the play button the main menu will disappear while the options menu will become visible.
+
+<img width="281" alt="image" src="https://github.com/Smash-Keyboard-Studios/Meltdown/assets/145476104/6a1a726b-ca84-413c-ae1a-3522865173ac">
+
+If the player clicks on the Credits button just like with both the play and options button the main menu will disappear and the Credits menu will be displayed.
+
+<img width="284" alt="image" src="https://github.com/Smash-Keyboard-Studios/Meltdown/assets/145476104/bd4798c8-6f1f-490b-839c-8f31ef91b163">
+
+Next I will explain the Play Menu. 
+
+<img width="411" alt="image" src="https://github.com/Smash-Keyboard-Studios/Meltdown/assets/145476104/4456a44a-109c-405d-bf62-98fff91df234">
+
+The play menu has 3 buttons, New Game, Load Game and Close. Both new game and load game once clicked will bring up a pop up. 
+
+<img width="398" alt="image" src="https://github.com/Smash-Keyboard-Studios/Meltdown/assets/145476104/cee4b6cb-6b64-4233-b1b2-3d6f458b7ca0">
+<img width="401" alt="image" src="https://github.com/Smash-Keyboard-Studios/Meltdown/assets/145476104/ebf83347-698c-4ef5-8565-c7d858f92e84">
+<img width="281" alt="image" src="https://github.com/Smash-Keyboard-Studios/Meltdown/assets/145476104/37952f1a-234a-4e6d-a6ab-0f426f591515">
+<img width="278" alt="image" src="https://github.com/Smash-Keyboard-Studios/Meltdown/assets/145476104/abbe7c6e-25df-4b2a-81bc-fe15325dacbb">
+
+When the new or load game pop up the player will be able to press two more buttons Yes and No. Both no buttons will close the pop up that occurred. If the player clicks yes on the new game pop up it will override their save data and allow them to begin the game from the beginning. However if the player clicks yes on the load menu it will load their current save.
+
+<img width="284" alt="image" src="https://github.com/Smash-Keyboard-Studios/Meltdown/assets/145476104/80019f55-cf59-4b5a-9f33-be8bc188261f">
+<img width="280" alt="image" src="https://github.com/Smash-Keyboard-Studios/Meltdown/assets/145476104/96fefa53-0761-41af-a004-ff25fbc3898e">
+<img width="283" alt="image" src="https://github.com/Smash-Keyboard-Studios/Meltdown/assets/145476104/84e1dc1e-8625-493c-b54e-4695f98d6966">
+<img width="286" alt="image" src="https://github.com/Smash-Keyboard-Studios/Meltdown/assets/145476104/fb9f7880-799f-4d1c-8344-ce3186f80810">
+
+If the player clicks the close button the play menu will close and the player will return back to the main menu.
