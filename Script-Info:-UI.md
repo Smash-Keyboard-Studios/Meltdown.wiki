@@ -6,6 +6,7 @@ While the pause menu is connected to the player holder prefab, the main menu is 
 
 <img width="126" alt="image" src="https://github.com/Smash-Keyboard-Studios/Meltdown/assets/145476104/94ec04cc-0b52-4bc7-8807-bcff2e94f0ea">
 
+**Main Menu**
 First I will explain the main menu. 
 
 <img width="419" alt="image" src="https://github.com/Smash-Keyboard-Studios/Meltdown/assets/145476104/99b941f4-3e06-4362-9c4f-111043b1b6ae">
@@ -57,3 +58,29 @@ Both the volume and mouse sensitivity are controlled by sliders. As the name sug
 <img width="281" alt="image" src="https://github.com/Smash-Keyboard-Studios/Meltdown/assets/145476104/f73f594f-2a82-4c5f-b572-f8c681d104cc">
 <img width="278" alt="image" src="https://github.com/Smash-Keyboard-Studios/Meltdown/assets/145476104/069be44e-6bb4-413e-bfcb-cfda06b253e2">
 
+Toggle crouch lets the player decide if they want to have it where they hold down the crouch button (CTRL key) or toggle/press the button down to crouch then again to un-crouch.
+
+<img width="288" alt="image" src="https://github.com/Smash-Keyboard-Studios/Meltdown/assets/145476104/2094f7d8-a949-4d2e-a06d-8eb037e774e8">
+
+Next are the three buttons that are on the options page. Save settings, Delete Save Data, and close buttons. Just like the play menu the close button closes the options menu and has the player return to the main menu. This also automatically saves the settings if they have changed or not.
+
+<img width="278" alt="image" src="https://github.com/Smash-Keyboard-Studios/Meltdown/assets/145476104/880a6fa5-4f24-4ea7-aa20-4dd0d0dd2f20">
+
+The next button is save settings. As it says this saves the current/changed settings once pressed. It activates a pop up letting the player know that they have saved their settings and are free to leave the page. The pop up is set on a timer so it will disappear after a few seconds.
+
+<img width="283" alt="image" src="https://github.com/Smash-Keyboard-Studios/Meltdown/assets/145476104/3a0e8ecd-353f-48a7-9942-c2388e4fe7dd">
+<img width="374" alt="image" src="https://github.com/Smash-Keyboard-Studios/Meltdown/assets/145476104/b9494fbb-340e-48d2-a214-224100763a16">
+
+The delete saved data button once clicked, allows the player to delete any saved data that they may have.
+
+<img width="279" alt="image" src="https://github.com/Smash-Keyboard-Studios/Meltdown/assets/145476104/f909e159-15c8-4293-9800-2dc8b7d1b0d1">
+
+The last thing on the main menu is the credits menu. 
+
+<img width="782" alt="image" src="https://github.com/Smash-Keyboard-Studios/Meltdown/assets/145476104/351bea75-89a1-4341-82ed-9d222e5810ec">
+
+Just like the play menu and options menu, the credits menu has a close button which once pressed closes the credits menu and send the player back to the main menu.
+
+<img width="281" alt="image" src="https://github.com/Smash-Keyboard-Studios/Meltdown/assets/145476104/78a2ce7e-d2e1-4cfd-9040-01940b9477c1">
+
+Once the player goes into the credits menu a animation will automatically play which are the credits. The credits show things such as roles, teams, and members.
