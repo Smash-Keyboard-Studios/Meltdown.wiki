@@ -89,6 +89,10 @@ Once the player goes into the credits menu a animation will automatically play w
 
 <img width="191" alt="image" src="https://github.com/Smash-Keyboard-Studios/Meltdown/assets/145476104/80a8de7e-3022-4a22-b719-793e252c0cb6">
 
+This is the link to the Main Menu Script
+
+[Main Menu Script](https://github.com/Smash-Keyboard-Studios/Meltdown/blob/Staging/MeltdownUnity/Assets/Scripts/UI/MainMenu.cs)
+
 **Pause Menu**
 
 Next I will explain the pause menu.
