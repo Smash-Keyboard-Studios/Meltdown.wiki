@@ -6,7 +6,10 @@ While the pause menu is connected to the player holder prefab, the main menu is 
 
 <img width="126" alt="image" src="https://github.com/Smash-Keyboard-Studios/Meltdown/assets/145476104/94ec04cc-0b52-4bc7-8807-bcff2e94f0ea">
 
+
 **Main Menu**
+***
+
 
 First I will explain the main menu. 
 
@@ -85,3 +88,5 @@ Just like the play menu and options menu, the credits menu has a close button wh
 <img width="281" alt="image" src="https://github.com/Smash-Keyboard-Studios/Meltdown/assets/145476104/78a2ce7e-d2e1-4cfd-9040-01940b9477c1">
 
 Once the player goes into the credits menu a animation will automatically play which are the credits. The credits show things such as roles, teams, and members.
+
+***
