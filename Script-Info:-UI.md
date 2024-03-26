@@ -8,8 +8,6 @@ While the pause menu is connected to the player holder prefab, the main menu is 
 
 
 **Main Menu**
-***
-
 
 First I will explain the main menu. 
 
