@@ -22,6 +22,10 @@ If the player clicks on the Credits button just like with both the play and opti
 
 <img width="284" alt="image" src="https://github.com/Smash-Keyboard-Studios/Meltdown/assets/145476104/bd4798c8-6f1f-490b-839c-8f31ef91b163">
 
+If the player clicks on the Quit To Desktop button they will quit the game and return to their desktop menu.
+
+<img width="280" alt="image" src="https://github.com/Smash-Keyboard-Studios/Meltdown/assets/145476104/eedadb5d-8318-4d4a-a0a2-1938ce651fe7">
+
 Next I will explain the Play Menu. 
 
 <img width="411" alt="image" src="https://github.com/Smash-Keyboard-Studios/Meltdown/assets/145476104/4456a44a-109c-405d-bf62-98fff91df234">
@@ -41,3 +45,9 @@ When the new or load game pop up the player will be able to press two more butto
 <img width="286" alt="image" src="https://github.com/Smash-Keyboard-Studios/Meltdown/assets/145476104/fb9f7880-799f-4d1c-8344-ce3186f80810">
 
 If the player clicks the close button the play menu will close and the player will return back to the main menu.
+
+<img width="280" alt="image" src="https://github.com/Smash-Keyboard-Studios/Meltdown/assets/145476104/8c0004f5-0aff-468e-b403-fb964e044b07">
+
+Next is the Options Menu. This menu allows the player to change their settings at will. These settings include volume, mouse sensitivity, and toggle crouch.
+
+<img width="402" alt="image" src="https://github.com/Smash-Keyboard-Studios/Meltdown/assets/145476104/9cf33849-f7b3-453b-8fbd-24f12adebd69">
