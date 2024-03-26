@@ -87,4 +87,8 @@ Just like the play menu and options menu, the credits menu has a close button wh
 
 Once the player goes into the credits menu a animation will automatically play which are the credits. The credits show things such as roles, teams, and members.
 
-***
+<img width="191" alt="image" src="https://github.com/Smash-Keyboard-Studios/Meltdown/assets/145476104/80a8de7e-3022-4a22-b719-793e252c0cb6">
+
+**Pause Menu**
+
+Next I will explain the pause menu.
