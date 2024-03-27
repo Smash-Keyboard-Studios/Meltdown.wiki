@@ -227,9 +227,11 @@ This script allows for rotation rotation of a gauge hand forwards and backwards 
 
 - **Rotation Axis** – Allows the setting of the axis to rotate around. The arguments should be 1, 0, or -1 for X, Y, & Z. The default rotation for the gauge pin/hand’s X, Y & Z degrees should be in whole numbers.
 
-- **Heat/Cool Rotation Points** – Allows for the custom setting of points to rotate to along the way (in degrees). The first heat rotation point corresponds to the start point and the final heat point marks the last point the device can be heated to. The first cool rotation point is the furthest point the device can be cooled to, which can be the same as the start point. Note that these settings are overridden by the Equal Heat/Cool Points feature. These points can also be negative, but will not work as expected in some cases.
+- **Min Degrees Below Start (0-360)** – Sets the degrees below the start at which the minimum rotation point should be.
 
-- **Equal Heat/Cool Points (0-50)** – For this feature, you specify a number of equal proportions in which the heat or cool scale can be divided into. If this value is 0, the custom points above are used, otherwise this feature overrides them with points equally spaced apart based on a value for each scale. For each scale, there is also an end point (1–360 in degrees) which determines the size of the scale.
+- **Fire/Ice Percentage (0-100)**  – Splits the scale according to Max Degrees below into hundredths and then rotates forwards/backwards by the fire/ice amounts.
+
+- **Max Degrees (0-360)** – Sets the degrees at which a unified heat and cool scale should end at.
 
 - **Heating/Cooling Speed (0-100)** – Allows you to specify arbitrary values for speeds which can be determined during testing and which equate to the speed of either the heating or cooling rotation.
 
@@ -245,7 +247,13 @@ This script allows for rotation rotation of a gauge hand forwards and backwards 
 
 - **Final Pin Location** – This moves the location of the gauge hand/pin to the final (heat rotation) position.
 
+- **Min Location** – This moves to the location of the first cool rotation point (in other words, the minimum location of the scale).
+
 ### Test Features
+
+- **Heat/Cool Rotation Points** – Allows for the custom setting of points to rotate to along the way (in degrees). The first heat rotation point corresponds to the start point and the final heat point marks the last point the device can be heated to. The first cool rotation point is the furthest point the device can be cooled to, which can be the same as the start point. Note that these settings are overridden by the Equal Heat/Cool Points feature. These points can also be negative, but will not work as expected in some cases.
+
+- **Equal Heat/Cool Points (0-50)** – For this feature, you specify a number of equal proportions in which the heat or cool scale can be divided into. If this value is 0, the custom points above are used, otherwise this feature overrides them with points equally spaced apart based on a value for each scale. For each scale, there is also an end point (1–360 in degrees) which determines the size of the scale.
 
 - **Auto Cool Delay (0-100)** – Sets the delay in seconds for autocooling to trigger.
 
@@ -263,7 +271,6 @@ This script allows for rotation rotation of a gauge hand forwards and backwards 
 
 - **Starting Position/Rotation** – Allows the overriding of the starting position and starting rotation with Euler angles, respectively, if turned on.
 
-- **Min Location** – This moves to the location of the first cool rotation point (in other words, the minimum location of the scale).
 
 ## [Link to Script File](https://github.com/solent-group/StudioModule2024/blob/Master/StudioUnityProject/Assets/Scripts/Puzzle%20Elements/Steam%20Generator/GaugeIndicator.cs)
 
