@@ -25,7 +25,7 @@ This script moves each half of a door to open and close a gap.
 - Door Speed (0-10) – Sets the speed the door opens at.
 - Open Door  – Opens/Closes the door.
 
-## [Link to Script File](https://github.com/solent-group/StudioModule2024/blob/Master/StudioUnityProject/Assets/Scripts/Puzzle%20Elements/Sliding%20Circular%20Door/SlidingCircularDoor.cs)
+## [Link to Script File](https://github.com/Smash-Keyboard-Studios/Meltdown/blob/Master/MeltdownUnity/Assets/Scripts/Puzzle%20Elements/Sliding%20Circular%20Door/SlidingCircularDoor.cs)
 
 ## Features to Implement
 - Currently none.
