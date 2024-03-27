@@ -41,7 +41,7 @@ This script plays explosion sounds at the start of the level, with accompanying 
 - **Shake**  – Shakes the camera according to the shake parameters.
 - **Play Clips**  – Plays the tracks according to the audio parameters.
 
-## [Link to Script File](https://github.com/solent-group/StudioModule2024/blob/Master/StudioUnityProject/Assets/Scripts/Managers/BoomEntrance/BoomEntrance.cs)
+## [Link to Script File](https://github.com/Smash-Keyboard-Studios/Meltdown/blob/Master/MeltdownUnity/Assets/Scripts/Managers/BoomEntrance/BoomEntrance.cs)
 
 ## Features to Implement
 - Shake and Play Audio Clip Booleans. 
