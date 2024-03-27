@@ -2,7 +2,7 @@
 
 ![Gauge Hand Rotation](https://github.com/solent-group/StudioModule2024/assets/943031/0a923fad-522b-4ef4-bf33-ff26caed0dd8)
 
-This script allows for rotation rotation of a gauge hand forwards and backwards at different increments based on two different scales – one for heating and the other for cooling (the reverse). The hand should be positioned/orientated at the start.
+This script allows for rotation rotation of a gauge hand forwards and backwards at different increments based on two different scales – one for heating and the other for cooling (the reverse). The position/orientation of the gauge hand in the inspector is assumed the starting position.
 
 ## Locations Used
 
