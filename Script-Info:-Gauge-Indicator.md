@@ -273,7 +273,7 @@ This script allows for rotation rotation of a gauge hand forwards and backwards 
 - **Starting Position/Rotation** – Allows the overriding of the starting position and starting rotation with Euler angles, respectively, if turned on.
 
 
-## [Link to Script File](https://github.com/solent-group/StudioModule2024/blob/Master/StudioUnityProject/Assets/Scripts/Puzzle%20Elements/Steam%20Generator/GaugeIndicator.cs)
+## [Link to Script File](https://github.com/Smash-Keyboard-Studios/Meltdown/blob/Master/MeltdownUnity/Assets/Scripts/Puzzle%20Elements/Steam%20Generator/GaugeIndicator.cs)
 
 ## Features to Implement
 - tooltips
