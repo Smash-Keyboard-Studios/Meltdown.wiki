@@ -19,6 +19,7 @@ This script allows for rotation rotation of a gauge hand forwards and backwards 
 
 <tr><th colspan="2">Rotation Parameters</th></tr>
 <tr><td>Rotation Axis</td><td>{x: 0, y: 0, z: -1} (back)</td></tr>
+<tr><td>Min Degrees Below Start</td><td>90</td></tr>
 <tr><td>Fire Percentage [Positive]</td><td>40</td></tr>
 <tr><td>Ice Percentage [Negative]</td><td>20</td></tr>
 <tr><td>Heating Speed [Positive]</td><td>40</td></tr>
