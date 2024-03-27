@@ -2,7 +2,7 @@
 
 ![Gauge Hand Rotation](https://github.com/solent-group/StudioModule2024/assets/943031/0a923fad-522b-4ef4-bf33-ff26caed0dd8)
 
-This script allows for rotation rotation of a gauge hand forwards and backwards at different increments based on two different scales – one for heating and the other for cooling (the reverse). The position/orientation of the gauge hand in the inspector is assumed the starting position.
+This script allows for rotation rotation of a gauge hand forwards and backwards at different increments based on two different scales – one for heating and the other for cooling (the reverse).
 
 ## Locations Used
 
@@ -228,7 +228,7 @@ This script allows for rotation rotation of a gauge hand forwards and backwards 
 
 - **Rotation Axis** – Allows the setting of the axis to rotate around. The arguments should be 1, 0, or -1 for X, Y, & Z. The default rotation for the gauge pin/hand’s X, Y & Z degrees should be in whole numbers.
 
-- **Min Degrees Below Start (0-360)** – Sets the degrees below the start at which the minimum rotation point should be.
+- **Min Degrees Below Start (0-360)** – Sets the degrees below the start at which the minimum rotation point should be. The position/orientation of the gauge hand in the inspector is assumed the starting position.
 
 - **Fire/Ice Percentage (0-100)**  – Splits the scale according to Max Degrees below into hundredths and then rotates forwards/backwards by the fire/ice amounts.
 
