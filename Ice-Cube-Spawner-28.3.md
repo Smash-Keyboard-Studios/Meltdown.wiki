@@ -1,6 +1,6 @@
 ![image](https://github.com/Smash-Keyboard-Studios/Meltdown/assets/157402743/3be746e2-6bb4-4d0d-ad74-1e58b384b8b4)
 
-add interactiveobject onto button
+add interactiveobject onto button, drag the empty object you would like to spawn from onto it and give it .spawncube
 
 ![image](https://github.com/Smash-Keyboard-Studios/Meltdown/assets/157402743/0b6c2216-4c3a-4a2f-9008-3cca92eb3de4)
 
