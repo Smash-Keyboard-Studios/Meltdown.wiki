@@ -3,7 +3,7 @@ The note system provides a way to add information pieces to any scene.
 
 # How to add to a scene
 <details>
-<summery>How to add to a scene<summery>
+<summery>How to add to a scene</summery>
 
 ## Step 1 - add the physical note
 ![image](https://github.com/Smash-Keyboard-Studios/Meltdown/assets/98326467/108a433c-a184-47a7-9480-eb81ebfdabb9)
