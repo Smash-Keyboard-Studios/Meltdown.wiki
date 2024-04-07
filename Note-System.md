@@ -2,6 +2,7 @@
 The note system provides a way to add information pieces to any scene.
 
 # How to add to a scene
+
 <details>
 <summery>How to add to a scene</summery>
 
