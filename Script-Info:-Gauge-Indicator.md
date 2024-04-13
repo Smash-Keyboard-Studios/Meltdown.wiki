@@ -264,7 +264,7 @@ This script allows for rotation rotation of a gauge hand forwards and backwards 
 
 - **Prev/Current/Next Rotation Point** – The literal previous, current and next rotation points without factoring in repetition.
 
-## Test Features
+### Test Features
 
 - **Auto Cool Delay (0-100)** – Sets the delay in seconds for autocooling to trigger.
 
