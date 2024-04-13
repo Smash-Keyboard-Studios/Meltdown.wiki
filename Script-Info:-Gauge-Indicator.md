@@ -238,7 +238,7 @@ This script allows for rotation rotation of a gauge hand forwards and backwards 
 
 ### Location Features
 
-- **Destinations** – Allows you to set points on the scales which can trigger events if the point is landed on. There is also a tolerance value which you can set, allowing for a range of values either side to trigger a corresponding event. For instance, if the tolerance was 10, 10 degrees either side of the degrees of the actual position (relative to the starting point) would trigger the event in question.
+- **Destinations** – Allows you to set points on the scales which can trigger events if the point is stopped on. There is also a tolerance value which you can set, allowing for a range of values either side to trigger a corresponding event. For instance, if the tolerance was 10, 10 degrees either side of the degrees of the actual position (relative to the starting point) would trigger the event in question.
 
 - **Move To Next Point** – This corresponds to a single heating rotation (normally in the positive direction).
 
@@ -250,11 +250,21 @@ This script allows for rotation rotation of a gauge hand forwards and backwards 
 
 - **Min Location** – This moves to the location of the first cool rotation point (in other words, the minimum location of the scale).
 
-### Test Features
+### Repetition Features
 
-- **Heat/Cool Rotation Points** – Allows for the custom setting of points to rotate to along the way (in degrees). The first heat rotation point corresponds to the start point and the final heat point marks the last point the device can be heated to. The first cool rotation point is the furthest point the device can be cooled to, which can be the same as the start point. Note that these settings are overridden by the Equal Heat/Cool Points feature. These points can also be negative, but will not work as expected in some cases.
+- **Fire/Ice Calls (0-50)** – Determines the number of times a heat or cool rotation happens in succession.
+- **Remaining Fire/Ice Calls (0-50)** – The real-time number of heat or cool rotations to do after the current one.
+- **Prev/Current/Next Stop** – The previous, current and next rotation points when factoring in repetition.
 
-- **Equal Heat/Cool Points (0-50)** – For this feature, you specify a number of equal proportions in which the heat or cool scale can be divided into. If this value is 0, the custom points above are used, otherwise this feature overrides them with points equally spaced apart based on a value for each scale. For each scale, there is also an end point (1–360 in degrees) which determines the size of the scale.
+### Scale Features
+
+- **Equal Heat/Cool Points (0-50)** – For this feature, you specify a number of equal proportions in which the heat or cool scale can be divided into. If this value is 0, the custom points below are used, otherwise this feature overrides them with points equally spaced apart based on a value for each scale. For each scale, there is also an end point (20–360 in degrees) which determines the size of the scale.
+
+- **Heat/Cool Rotation Points** – Allows for the custom setting of points to rotate to along the way (in degrees). The first heat rotation point corresponds to the start point and the final heat point marks the last point the device can be heated to. The first cool rotation point is the furthest point the device can be cooled to, which can be the same as the start point. Note that these settings are overridden by the Equal Heat/Cool Points feature. These points can also be negative, but may not work as expected in some cases.
+
+- **Prev/Current/Next Rotation Point** – The literal previous, current and next rotation points without factoring in repetition.
+
+## Test Features
 
 - **Auto Cool Delay (0-100)** – Sets the delay in seconds for autocooling to trigger.
 
@@ -268,10 +278,7 @@ This script allows for rotation rotation of a gauge hand forwards and backwards 
 
 - **Heat Only Scale** – if turned on, ignores the cool rotation points and uses the heat rotation points for when cooling happens.
 
-- **Fire/Ice Calls (0-50)** – Determines the number of times a heat or cool rotation happens in succession.
-
 - **Starting Position/Rotation** – Allows the overriding of the starting position and starting rotation with Euler angles, respectively, if turned on.
-
 
 ## [Link to Script File](https://github.com/Smash-Keyboard-Studios/Meltdown/blob/Master/MeltdownUnity/Assets/Scripts/Puzzle%20Elements/Steam%20Generator/GaugeIndicator.cs)
 
