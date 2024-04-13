@@ -14,7 +14,65 @@ This script allows for rotation rotation of a gauge hand forwards and backwards 
 
 ## Inspector Values
 
-### Week 9 Version (Current)
+### Week 10 Version (Current)
+<table>
+
+<tr><th colspan="2">Rotation Parameters</th></tr>
+<tr><td>Rotation Axis</td><td>{x: 0, y: 0, z: -1} (back)</td></tr>
+<tr><td>Min Degrees Below Start</td><td>90</td></tr>
+<tr><td>Fire Percentage [Positive]</td><td>40</td></tr>
+<tr><td>Ice Percentage [Negative]</td><td>20</td></tr>
+<tr><td>Heating Speed [Positive]</td><td>40</td></tr>
+<tr><td>Cooling Speed [Negative]</td><td>40</td></tr>
+
+<tr><th colspan="2">Location Parameters</th></tr>
+<tr><td>Destinations</td><td>1</td></tr>
+<tr><td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[0]</td><td>{Name=On, MinPosition=160, MaxPosition=180}</td></tr>
+<tr><td>Move To Next Point</td><td>Off</td></tr>
+<tr><td>Move To Prev Point</td><td>Off</td></tr>
+<tr><td>Reset Pin Location</td><td>Off</td></tr>
+<tr><td>Final Pin Location</td><td>Off</td></tr>
+<tr><td>Min Location</td><td>Off</td></tr>
+
+<tr><th colspan="2">Repetition Parameters</th></tr>
+<tr><td>Fire Calls</td><td>1</td></tr>
+<tr><td>Ice Calls</td><td>1</td></tr>
+<tr><td>Remaining Fire Calls</td><td>0</td></tr>
+<tr><td>Remaining Fire Calls</td><td>0</td></tr>
+<tr><td>Previous Stop</td><td>0.0</td></tr>
+<tr><td>Current Stop</td><td>0.0</td></tr>
+<tr><td>Next Stop</td><td>0.0</td></tr>
+
+<tr><th colspan="2">Scale Parameters</th></tr>
+<tr><td>Equal Heat Points</td><td>3</td></tr>
+<tr><td>Equal Heat End Point</td><td>210</td></tr>
+<tr><td>Equal Cool Points</td><td>7</td></tr>
+<tr><td>Equal Cool End Point</td><td>210</td></tr>
+<tr><td>Heat Rotation Points</td><td>{0, 70, 140, 210}</td></tr>
+<tr><td>Cool Rotation Points</td><td>{0, 35, 70, 105, 140, 175, 210}</td></tr>
+<tr><td>Previous Rotation Point </td><td>0.0</td></tr>
+<tr><td>Current Rotation Point </td><td>0.0</td></tr>
+<tr><td>Next Rotation Point </td><td>0.0</td></tr>
+
+<tr><th colspan="2">Test-Only Rotation Parameters</th></tr>
+<tr><td>Auto Cool Delay</td><td>2</td></tr>
+<tr><td>Auto Cool (On)</td><td>Off</td></tr>
+<tr><td>Auto Cool Trigger (On)</td><td>Off</td></tr>
+<tr><td>Instant Rotation</td><td>Off</td></tr>
+<tr><td>Runtime Position</td><td>Off</td></tr>
+<tr><td>Heat Only Scale</td><td>Off</td></tr>
+
+<tr><th colspan="2">Test-Only Location Parameters</th></tr>
+<tr><td>Set Start Position</td><td>Off</td></tr>
+<tr><td>Start Position</td><td>{x: 0, y: 0, z: 0}</td></tr>
+<tr><td>Set Start Rotation</td><td>Off</td></tr>
+<tr><td>Start Rotation</td><td>{x: 0, y: 0, z: 0}</td></tr>
+
+</table></details>
+
+<details>
+<summary><b>Week 9 Version</b></summary>
+
 <table>
 
 <tr><th colspan="2">Rotation Parameters</th></tr>
@@ -254,7 +312,7 @@ This script allows for rotation rotation of a gauge hand forwards and backwards 
 
 - **Fire/Ice Calls (0-50)** – Determines the number of times a heat or cool rotation happens in succession.
 - **Remaining Fire/Ice Calls (0-50)** – The real-time number of heat or cool rotations to do after the current one.
-- **Prev/Current/Next Stop** – The previous, current and next rotation points when factoring in repetition.
+- **Prev/Current/Next Stop** – Displays the previous, current and next rotation points when factoring in repetition.
 
 ### Scale Features
 
@@ -262,7 +320,7 @@ This script allows for rotation rotation of a gauge hand forwards and backwards 
 
 - **Heat/Cool Rotation Points** – Allows for the custom setting of points to rotate to along the way (in degrees). The first heat rotation point corresponds to the start point and the final heat point marks the last point the device can be heated to. The first cool rotation point is the furthest point the device can be cooled to, which can be the same as the start point. Note that these settings are overridden by the Equal Heat/Cool Points feature. These points can also be negative, but may not work as expected in some cases.
 
-- **Prev/Current/Next Rotation Point** – The literal previous, current and next rotation points without factoring in repetition.
+- **Prev/Current/Next Rotation Point** – Displays the literal previous, current and next rotation points without factoring in repetition.
 
 ### Test Features
 
