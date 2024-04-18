@@ -33,6 +33,7 @@ This script allows for rotation rotation of a gauge hand forwards and backwards 
 <tr><td>Reset Pin Location</td><td>Off</td></tr>
 <tr><td>Final Pin Location</td><td>Off</td></tr>
 <tr><td>Min Location</td><td>Off</td></tr>
+<tr><td>Last Movement</td><td>Default Position</td></tr>
 
 <tr><th colspan="2">Repetition Parameters</th></tr>
 <tr><td>Fire Calls</td><td>1</td></tr>
