@@ -22,6 +22,7 @@ This script allows for rotation rotation of a gauge hand forwards and backwards 
 <tr><td>Min Degrees Below Start</td><td>90</td></tr>
 <tr><td>Fire Percentage [Positive]</td><td>40</td></tr>
 <tr><td>Ice Percentage [Negative]</td><td>20</td></tr>
+<tr><td>Max Degrees</td><td>180</td></tr>
 <tr><td>Heating Speed [Positive]</td><td>40</td></tr>
 <tr><td>Cooling Speed [Negative]</td><td>40</td></tr>
 
