@@ -309,6 +309,8 @@ This script allows for rotation rotation of a gauge hand forwards and backwards 
 
 - **Min Location** – This moves to the location of the first cool rotation point (in other words, the minimum location of the scale).
 
+- **Last Movement** - Displays the latest movement (Next, Previous, Default, Final or Min Points).
+
 ### Repetition Features
 
 - **Fire/Ice Calls (0-50)** – Determines the number of times a heat or cool rotation happens in succession.
